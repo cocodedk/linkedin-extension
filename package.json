@@ -24,7 +24,7 @@
     "lead-scraper"
   ],
   "author": "Babak Bandpey",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@playwright/test": "^1.57.0",
     "@vitest/coverage-v8": "^1.6.1",
